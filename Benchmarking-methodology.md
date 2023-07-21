@@ -11,6 +11,13 @@ minimap2 -ax map-ont hg002_ont.fastq -t 16 -Y --MD --reference hg_grch38_noAlts.
 
 minimap2 -ax map-hifi hg002_hifi.fastq -t 16 -Y --MD --reference hg_grch37_noAlts.fasta | samtools sort - > hg002_hifi_grch37.bam
 minimap2 -ax map-hifi hg002_hifi.fastq -t 16 -Y --MD --reference hg_grch38_noAlts.fasta | samtools sort - > hg002_hifi_grch38.bam
+
+samtools index hg002_ont_grch37.bam
+samtools index hg002_ont_grch38.bam
+
+samtools index hg002_hifi_grch37.bam
+samtools index hg002_hifi_grch38.bam
+
 ```
 
 # SV calling
