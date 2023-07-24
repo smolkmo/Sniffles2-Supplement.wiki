@@ -83,5 +83,18 @@ for genome in "grch37" "grch38"; do
 done
 ```
 
-
 # Benchmark
+## GRCh37 / GIAB v0.6 SV benchmark
+```bash
+for longreads in "ont" "hifi"; do
+    truvari bench -b HG002_SVs_Tier1_v0.6.vcf.gz -c hg002_${longreads}_grch37.vcf -o truvari_bench_${longreads} -f grch37.fasta --includebed HG002_SVs_Tier1_v0.6.bed --passonly --giabreport
+done
+```
+
+## GRCh38 / Challenging Medical Relevant Genes (CMRG) benchmark
+```bash
+for longreads in "ont" "hifi"; do
+    truvari bench -b HG002_CMRG_v0.01.vcf.gz -c hg002_${longreads}_grch38.vcf -o truvari_bench -f grch38.fa --includebed HG002_GRCh38_CRMG_v0.01.bed --passonly
+done
+```
+
