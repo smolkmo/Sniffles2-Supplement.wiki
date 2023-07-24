@@ -1,6 +1,8 @@
 # Data sources
 * [HG002 HiFi](https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/data/AshkenazimTrio/HG002_NA24385_son/PacBio_CCS_15kb/)
 * [HG002 ONT](https://labs.epi2me.io/gm24385_q20_2021.10/)
+* [HG002 GIAB 0.6](https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/NIST_SV_v0.6/)
+* [HG002 GIAB CMRG](https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/CMRG_v1.00/)
 
 # Mapping
 All mapping was done with minimap2 to the human genome version GRCh37 to test for the GIAB v0.6 SV benchmark and GRCh38 was used to test the Challenging Medical Relevant Genes (CMRG). For both cases only main chromosomes were used (no Alts).
